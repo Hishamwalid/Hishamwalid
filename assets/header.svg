@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-label="Hisham Walid - Computer Science and Engineering student at BAUET, NASA Space Apps Challenge 2026 team lead">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-label="Hisham Walid — Computer Science and Engineering undergraduate at BAUET. Interests: cryptography, information, and algorithms.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0A0A0B"/>
@@ -21,48 +21,35 @@
     <style>
       .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
       .mono { font-family: 'Consolas', 'SF Mono', Menlo, monospace; }
-      .drift { animation: drift 14s ease-in-out infinite; }
-      @keyframes drift { 0%,100% { opacity: 0.5; } 50% { opacity: 0.9; } }
     </style>
   </defs>
 
-  <rect width="900" height="290" fill="url(#bg)"/>
-  <rect width="900" height="290" fill="url(#grid)"/>
+  <rect width="900" height="250" fill="url(#bg)"/>
+  <rect width="900" height="250" fill="url(#grid)"/>
 
   <!-- top rule -->
   <rect x="0" y="0" width="900" height="3" fill="url(#rule)" opacity="0.85"/>
 
   <!-- kicker -->
-  <text x="450" y="72" text-anchor="middle" class="mono" font-size="13" letter-spacing="4.5" fill="#A8D5BA">HELLO, I&#8217;M</text>
+  <text x="450" y="62" text-anchor="middle" class="mono" font-size="13" letter-spacing="4.5" fill="#A8D5BA">CSE UNDERGRADUATE &#183; BAUET</text>
 
   <!-- name -->
-  <text x="450" y="140" text-anchor="middle" class="sans" font-size="58" font-weight="600" letter-spacing="6" fill="url(#nameGrad)">HISHAM WALID</text>
+  <text x="450" y="130" text-anchor="middle" class="sans" font-size="60" font-weight="600" letter-spacing="6" fill="url(#nameGrad)">HISHAM WALID</text>
 
   <!-- divider -->
-  <rect x="340" y="162" width="220" height="1" fill="#FFFFFF" opacity="0.16"/>
+  <rect x="340" y="152" width="220" height="1" fill="#FFFFFF" opacity="0.16"/>
 
-  <!-- role -->
-  <text x="450" y="196" text-anchor="middle" class="sans" font-size="16" fill="#E8E8EA">Computer Science &amp; Engineering &#183; Bangladesh Army University of Engineering &amp; Technology</text>
+  <!-- focus -->
+  <text x="450" y="186" text-anchor="middle" class="sans" font-size="18" font-weight="500" letter-spacing="0.4"><tspan fill="#B0E0E6">Cryptography</tspan><tspan fill="#6E6E72">  &#183;  </tspan><tspan fill="#A8D5BA">Information</tspan><tspan fill="#6E6E72">  &#183;  </tspan><tspan fill="#F2C0CB">Algorithms</tspan></text>
 
-  <text x="450" y="220" text-anchor="middle" class="sans" font-size="14" fill="#8A8A8E">Learning the systems. Understanding the risks. Building toward cybersecurity.</text>
-
-  <!-- pills -->
-  <g class="sans" font-size="12" text-anchor="middle">
-    <rect x="139" y="240" width="170" height="30" rx="15" fill="#131316" stroke="#B0E0E6" stroke-opacity="0.35"/>
-    <text x="224" y="259" fill="#B0E0E6" letter-spacing="1">CSE UNDERGRADUATE</text>
-
-    <rect x="323" y="240" width="284" height="30" rx="15" fill="#131316" stroke="#A8D5BA" stroke-opacity="0.35"/>
-    <text x="465" y="259" fill="#A8D5BA" letter-spacing="1">NASA SPACE APPS 2026 &#183; TEAM LEAD</text>
-
-    <rect x="621" y="240" width="140" height="30" rx="15" fill="#131316" stroke="#F2C0CB" stroke-opacity="0.35"/>
-    <text x="691" y="259" fill="#F2C0CB" letter-spacing="1">AKRASIA TEAM</text>
-  </g>
+  <!-- subtitle -->
+  <text x="450" y="214" text-anchor="middle" class="sans" font-size="14.5" fill="#8A8A8E">Exploring unconventional approaches &#8212; and whether they hold up in practice.</text>
 
   <!-- quiet corner brackets -->
   <g stroke="#FFFFFF" stroke-opacity="0.14" fill="none" stroke-width="1.5">
     <path d="M 18 18 L 18 42 M 18 18 L 42 18"/>
     <path d="M 882 18 L 882 42 M 882 18 L 858 18"/>
-    <path d="M 18 272 L 18 248 M 18 272 L 42 272"/>
-    <path d="M 882 272 L 882 248 M 882 272 L 858 272"/>
+    <path d="M 18 232 L 18 208 M 18 232 L 42 232"/>
+    <path d="M 882 232 L 882 208 M 882 232 L 858 232"/>
   </g>
 </svg>

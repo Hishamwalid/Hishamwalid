@@ -2,179 +2,139 @@
   ============================================================
   Profile README for github.com/Hishamwalid
   ------------------------------------------------------------
-  Stats card (./profile/streak.svg) regenerates automatically
-  via .github/workflows/streak-stats.yml every day at 03:17 UTC.
+  Visual system: charcoal / white / powder blue / baby pink / soft green.
+  Local SVG assets live in ./assets.
 
-  Commit ratios below were measured on 2026-10-18 and only
-  drift slowly as more commits land. Everything else here is
-  either auto-generated or a stable fact.
+  The streak card (./profile/streak.svg) is generated automatically
+  by .github/workflows/streak-stats.yml — do not edit it by hand.
+
+  To add a project: copy a "###" block under Selected Projects.
+  To add a publication: use the commented template at the bottom.
+  To update academic status: edit the first bullet under Current Focus.
   ============================================================
 -->
 
 <p align="center">
-  <img src="./assets/header.svg" alt="Hisham Walid" width="100%">
+  <img src="./assets/header.svg" alt="Hisham Walid — Computer Science and Engineering undergraduate at BAUET, interested in cryptography, information, and algorithms" width="100%">
 </p>
 
-<p align="center">
-  <img src="./assets/typing.svg" alt="CSE student at BAUET, leading a NASA Space Apps 2026 team, building toward cybersecurity" width="100%">
-</p>
+## Introduction
 
-<p align="center">
-  <a href="https://bauet.ac.bd"><img src="https://img.shields.io/badge/University-BA%20UET-B0E0E6?style=flat-square" alt="BAUET"></a>
-  <a href="https://www.spaceappschallenge.org/"><img src="https://img.shields.io/badge/NASA%20Space%20Apps%202026-Team%20Lead-A8D5BA?style=flat-square" alt="NASA Space Apps 2026 Team Lead"></a>
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity-F2C0CB?style=flat-square" alt="Focus: Cybersecurity">
-  <img src="https://img.shields.io/badge/Org-AKRASIA-E8E8EA?style=flat-square" alt="AKRASIA">
-</p>
+I'm **Hisham Walid**, a Computer Science and Engineering undergraduate at **Bangladesh Army University of Engineering & Technology (BAUET)**. I'm interested in cryptography, information, and algorithms, and in testing unconventional approaches against established ones — not only for theoretical improvement, but for implementation cost, resource use, and practical value.
 
----
+I'm early in my degree and still exploring where to specialize. This page is a working record of what I'm building, reading, and trying to understand.
 
-## 👋 Hi, I'm Hisham Walid
+## Current Focus
 
-I'm a Computer Science & Engineering undergraduate at **Bangladesh Army University of Engineering & Technology (BAUET)**. I lead a team competing in the **2026 NASA Space Apps Challenge**, and I'm moving into cybersecurity — starting from the foundations: Linux, computer networks, and operating systems.
+- **Academic status** — Completed semester 3.1 of the bi-semester CSE program and awaiting results. Semester 3.2 is expected to begin in January 2027. <!-- update after results / when 3.2 starts -->
+- **Research goal** — Gain meaningful research experience and work toward a publication before completing semester 4.2.
+- **Direction** — Cryptography is my strongest current interest. My specialization is not fixed yet; I'm exploring encryption, information theory, compression, and algorithm design before committing.
+- **Long-term** — Pursue an MSc abroad.
+- **Approach** — Evaluate technical ideas beyond theory: implementation cost, resource requirements, limitations, and whether they offer a practical or economic advantage.
 
-What I care about is software that actually ships. The projects below are ones I led or contributed real code to, whether that's a game people can play, an app other students use every week, or a team running under a challenge deadline.
+## Selected Projects
 
-I'm currently strengthening my Linux administration, networking and systems fundamentals, and I plan to pursue postgraduate study in cybersecurity.
+A few projects that show how I think and build. Each entry covers the problem, the approach, and what was technically interesting or practically relevant.
 
----
+### VeilCal — silent emergency alerts behind a calculator
 
-## 📊 Stats
+**[Hishamwalid/EmergencyShake](https://github.com/Hishamwalid/EmergencyShake)** · `Java` `Android` · 3-person team
+
+- **Problem** — In an unsafe situation, opening an obvious SOS app can itself draw attention or escalate the threat.
+- **Approach** — An Android app that behaves as a normal calculator. Behind that interface it tracks location in the background and, when triggered, sends coordinates by SMS to up to three contacts, then calls them in sequence without opening a visible screen.
+- **Technical notes** — Java, Android SDK 24–34, OpenStreetMap through OSMDroid, background location, SMS and call handling.
+- **Practical relevance** — A personal-safety tool whose main design constraint is concealment as much as reliability.
+
+### Mars Horizon — a Mars outpost survival game
+
+**[Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer](https://github.com/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)** · `TypeScript` `Vite` `Vitest` · Team Lead, NASA Space Apps Challenge 2026
+
+- **Problem** — Keeping a crew alive on Mars is a lesson in trade-offs. The game teaches those trade-offs through play.
+- **Approach** — A browser strategy game for ages ~8–16 where players run a Martian research outpost, balancing power, oxygen, water, food, and morale. There are no enemies; the constraint is the budget, and the scenarios draw on NASA open data.
+- **Technical notes** — TypeScript 5.9, Vite 7.3, Vitest 3.2, continuous integration on every push, automated Vercel deployment, MIT licensed.
+- **Practical relevance** — An educational game built for the 2026 NASA Space Apps Challenge to make systems thinking and resource management tangible.
+
+### Forecast Farm — a farming game driven by real weather
+
+**[Shabab47/CSE-3108-WebProgramming-Group-Project-Forecast-Farm](https://github.com/Shabab47/CSE-3108-WebProgramming-Group-Project-Forecast-Farm)** · `JavaScript` `node:test` · [Live](https://forecast-farm.vercel.app) · CSE-3108 group project
+
+- **Problem** — Farming games usually invent their weather. What if the farm depended on the weather where the player actually is?
+- **Approach** — A 2D browser game using the player's location and a live Open-Meteo forecast: rain waters crops, heat dries them, and frost damages them. Crops grow in real time, with 16 plots, five crops, and a pump upgrade path.
+- **Technical notes** — Vanilla ES modules and plain CSS, with no framework and no runtime dependencies; a `node:test` suite; deployed on Vercel.
+- **Practical relevance** — Real data changes every decision, and the farm keeps running on real time whether or not the game is open.
+
+### BAUET Cover Generator — print-ready cover pages without the manual rebuild
+
+**Live app: [cover-lagbe.teamtheakrasia.workers.dev](https://cover-lagbe.teamtheakrasia.workers.dev)** · `Next.js` `TypeScript` `Tailwind CSS` `Zod` · AKRASIA team
+
+- **Problem** — Students rebuild the same formatted cover pages by hand for every assignment and lab report. It is repetitive and easy to get wrong.
+- **Approach** — Fill in a form once and get an A4 PDF matched to the department's format, generated in the browser instead of through server-side Chromium.
+- **Technical notes** — Next.js 14 App Router, TypeScript, Tailwind CSS, and Zod. PDF export uses SnapDOM and jsPDF client-side; content is kept in flat JSON, CSV, and HTML files rather than a database or CMS. Deployed on Cloudflare.
+- **Practical relevance** — A live tool built for BAUET students, with flat-file content that keeps updates as simple as a commit.
+
+#### More repositories
+
+- **[Hollow_beneath](https://github.com/Hishamwalid/Hollow_beneath)** — A narrative roguelite board game set in the world of The Hollow Beneath. `TypeScript` `Phaser`
+- **[Faculty Evaluation Bot](https://github.com/Hishamwalid/Faculty-evaluation)** — A bot that automates BAUET iEMS faculty evaluations, including the portal's AngularJS rendering. `Python` `Playwright`
+- **[CSE-3108](https://github.com/Hishamwalid/CSE-3108)** — Web programming lab evaluations: registration form, recipe page, and a PokéAPI app. `HTML` `CSS` `JavaScript` · [Live](https://hishamwalid.github.io/CSE-3108/)
+- **[Data-Structures-Algorithms](https://github.com/Hishamwalid/Data-Structures-Algorithms)** — Data structures and algorithms visualised the way I understood them. `HTML` `JavaScript`
+
+## Research Interests
+
+Areas I am reading about and exploring. This is not a list of active research projects.
+
+- **Cryptography and encryption** — how encryption schemes are designed, what assumptions they rest on, and where their real costs appear. *(Strongest current interest.)*
+- **Information and representation** — data compression, encoding, information theory, and entropy.
+- **Algorithms and efficiency** — algorithm design and optimization, resource-aware computation, and unconventional approaches to established problems.
+
+Across all three, I care about the same test: beyond a theoretical improvement, what does an idea cost to implement and run, where does it break, and does it offer a practical or economic advantage?
+
+## Current Investigations
+
+<details>
+<summary>Open questions I am exploring</summary>
+
+- Where does the practical cost of an encryption scheme actually sit — computation, memory, key management, or implementation complexity?
+- When do compression and encoding methods trade theoretical optimality for speed, memory, or simplicity, and on what kind of data does that trade pay off?
+- When does an unconventional algorithm become a real improvement over the established baseline once implementation overhead and resource cost are counted?
+
+</details>
+
+## Technical Toolkit
+
+Only tools that appear in the projects above.
+
+- **Languages** — `Java` `TypeScript` `JavaScript` `Python` `HTML` `CSS`
+- **Frameworks & libraries** — `Phaser` `Next.js` `Tailwind CSS` `Zod`
+- **Tools & platforms** — `Playwright` `Vite` `Vitest` `node:test` `Git` `GitHub Actions` `Vercel` `Cloudflare`
+
+<p align="center"><img src="./assets/divider.svg" alt="" width="100%"></p>
+
+## Activity
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img src="./profile/streak.svg" alt="GitHub streak and total contributions" width="520"></a>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hishamwalid&show_icons=true&hide=commits,total_commits&theme=dark&hide_border=true" alt="GitHub stats: total stars earned, total pull requests, total issues, repositories contributed to">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hishamwalid&layout=compact&theme=dark&hide_border=true" alt="Most used languages">
-</p>
+## Contact
 
-> **Total Contributions** on the card above includes work in private repositories — it's generated inside this repo by a GitHub Actions workflow using my own token, and it refreshes itself daily.
->
-> The commits row is deliberately hidden from the stats card. Public commit-count badges are built on GitHub's public event feed, so they can't see private repos and report a number well below my actual total. I'd rather show no commit count there than a misleading one — the accurate figure is on the card above.
-
----
-
-## 🚀 Featured Work
-
-### 🚀 Mars Horizon — Junior Astronaut Mission Trainer
-
-**Team Lead · [NASA Space Apps Challenge 2026](https://www.spaceappschallenge.org/)** · [Repository](https://github.com/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer)
-
-A space-survival strategy game for ages ~8–16, where you run a Martian research outpost. There are no enemies — the hardest thing you fight is a resource budget. You balance power, oxygen, water, food and morale, making the same kinds of trade-offs real NASA engineers face every day, built on real NASA open data.
-
-- **Stack:** TypeScript 5.9 · Vite 7.3 · Vitest 3.2
-- **Engineering:** CI on every push, automated Vercel deploys, MIT licensed
-- **My contribution:** 39 of 65 commits — team lead
-
----
-
-### 📄 BAUET Cover Generator
-
-**AKRASIA team** · [Live app](https://cover-lagbe.teamtheakrasia.workers.dev)
-
-A web app that generates print-ready, correctly formatted cover pages for BAUET assignment and lab reports. Fill the form once, get an A4 PDF matched to your department's official style — instead of rebuilding the same cover by hand every single submission.
-
-- **Stack:** Next.js 14 (App Router) · TypeScript · Tailwind CSS · Zod
-- **PDF export:** SnapDOM + jsPDF, rendered client-side — no server-side Chromium
-- **Storage:** flat files (JSON / CSV / HTML), no database, no CMS — content updates are just a git commit
-- **Hosted on:** Cloudflare Pages
-
----
-
-### 🌾 Forecast Farm
-
-**CSE-3108 Web Programming group project** · [Repository](https://github.com/Shabab47/CSE-3108-WebProgramming-Group-Project-Forecast-Farm)
-
-A 2D browser farming game driven by the **real weather at the player's own location**. Rain genuinely waters the crops, heat dries them out, frost wounds them — all of it from a live forecast rather than invented numbers. Crops grow in real time, so a six-hour crop takes six hours whether or not the game is open.
-
-- **Stack:** Vanilla JavaScript · `node:test` · hand-rolled dev server and import checker
-- **My contribution:** 88 of 182 commits
-
----
-
-### ☕ EmergencyShake
-
-**My first Java project** · [Repository](https://github.com/Hishamwalid/EmergencyShake)
-
-Built with two teammates — the first time I worked in a small team and had to write code other people had to read. It earned **⭐ 3** and is still the repo I'm most attached to, because it's where I learned that writing for other developers is a different skill entirely.
-
-- **Stack:** Java · 3-person team
-- **My contribution:** 63 of 131 commits
-
----
-
-<p align="center"><img src="./assets/divider.svg" width="100%"></p>
-
-## 📂 All Projects
-
-### Personal repositories
-
-| Project | What it is | Stack | My commits |
-|---|---|---|---|
-| [EmergencyShake](https://github.com/Hishamwalid/EmergencyShake) ⭐ | First Java project, 3-person team | Java | 63 / 131 |
-| [Hollow_beneath](https://github.com/Hishamwalid/Hollow_beneath) | 2D narrative board game | TypeScript | 30 / 64 |
-| [CSE-3108](https://github.com/Hishamwalid/CSE-3108) | Web Programming lab tasks · [live](https://hishamwalid.github.io/CSE-3108/) | JavaScript, CSS | 7 / 7 |
-| [Faculty-evaluation](https://github.com/Hishamwalid/Faculty-evaluation) | Playwright bot automating the BAUET iEMS portal | Python | 5 / 5 |
-| [Data-Structures-Algorithms](https://github.com/Hishamwalid/Data-Structures-Algorithms) | Algorithms written up the way I understood them | HTML | 13 / 13 |
-
-### Team projects
-
-| Project | What it is | Stack | My commits | Link |
-|---|---|---|---|---|
-| Mars Horizon | NASA Space Apps 2026 entry — **Team Lead** | TypeScript, Vite | 39 / 65 | [Repo](https://github.com/Theteamakrasia/Mars-Horizon-Junior-Astronaut-Mission-Trainer) |
-| BAUET Cover Generator | Print-ready BAUET cover pages | Next.js, Tailwind | — | [Live app](https://cover-lagbe.teamtheakrasia.workers.dev) |
-| Forecast Farm | Real-weather farming game | Vanilla JS | 88 / 182 | [Repo](https://github.com/Shabab47/CSE-3108-WebProgramming-Group-Project-Forecast-Farm) |
-
----
-
-## 🌱 What I'm learning right now
-
-- **Linux administration** — command line, permissions, users, services
-- **Computer networking** — how traffic actually moves, and how it's abused
-- **Operating systems** — processes, memory, what happens under the shell
-- **Security fundamentals** — threat modelling, secure defaults, reading code for risk
-
-The long term: postgraduate study in cybersecurity, and practical work where I can use these foundations for something real.
-
----
-
-## 🛠 Tech Stack
-
-**Shipped** — everything here is backed by commits you can click:
-
-`TypeScript` `JavaScript` `Java` `Python` `HTML` `CSS` `Next.js` `Tailwind CSS` `Vite` `Vitest` `Zod` `Git` `GitHub Actions` `Cloudflare Pages` `Vercel`
-
-**Learning** — no repos behind these yet, so I'm not claiming them as skills:
-
-`C` `C++` `SQL` `Bash` `Linux administration` `Networking`
-
----
-
-## 🏆 Highlights
-
-- 🛰️ **Team Lead** — NASA Space Apps Challenge 2026 (Nov 14–15, 2026)
-- 🚀 **60%** of the Mars Horizon codebase
-- 🌾 **48%** of the Forecast Farm codebase
-- 📄 Shipped a production web app that BAUET students actually use
-- 🤝 **17 pull requests** opened, and contributions to 4 repositories I don't own
-- 🦈 **Pull Shark** + **YOLO ×2** — pull requests merged into team projects
-- 👥 Part of the **AKRASIA** team
-- 🧱 8 projects across 5 personal repositories and 3 team repositories
-
----
-
-## 📬 Let's connect
-
-<!-- TODO: replace these with your real links -->
-<p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A0A0B?style=flat-square&logo=linkedin&logoColor=B0E0E6" alt="LinkedIn"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Email-0A0A0B?style=flat-square&logo=gmail&logoColor=F2C0CB" alt="Email"></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-0A0A0B?style=flat-square&logo=googlechrome&logoColor=A8D5BA" alt="Portfolio"></a>
-</p>
-
----
+- **GitHub** — [@Hishamwalid](https://github.com/Hishamwalid)
+- **Email** — [hishamwalid666555@gmail.com](mailto:hishamwalid666555@gmail.com)
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="Learning the systems. Understanding the risks. Building toward cybersecurity." width="100%">
+  <img src="./assets/footer.svg" alt="Working principle: A technically interesting solution is only meaningful when it can also be practically useful." width="100%">
 </p>
+
+<!--
+  ============================================================
+  Research & Publications
+  ------------------------------------------------------------
+  Hidden while empty — do not list planned or unsubmitted work
+  as a publication. When there is something to list, uncomment
+  and edit this section and place it before Activity:
+
+  ## Research & Publications
+
+  - **Paper title** — Authors. *Venue or preprint server*, year. [PDF](url) · [Code](url) · [DOI](url)
+  ============================================================
+-->
